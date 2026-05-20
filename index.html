@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab6-119-裴姝倩</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 30px;
+        }
+        h1 {
+            text-align: center;
+            color: #000;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #fff;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            font-size: 16px;
+        }
+        th {
+            background-color: #7ac9f0;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        td {
+            text-align: center;
+        }
+        .photo {
+            width: 180px;
+            height: 220px;
+            background-color: #7ac9f0;
+            padding: 0;
+        }
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        input[type="text"],
+        textarea {
+            width: 100%;
+            border: none;
+            text-align: center;
+            font-size: 16px;
+            font-family: inherit;
+            outline: none;
+            background: transparent;
+        }
+        textarea {
+            resize: none;
+            min-height: 60px;
+            text-align: center;
+        }
+        .btn-group {
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 10px 30px;
+            background-color: #7ac9f0;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+        button:hover {
+            background-color: #5ab8e0;
+        }
+        fieldset {
+            border: 1px solid #7ac9f0;
+            border-radius: 8px;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 1100px;
+            background: #fff;
+        }
+        legend {
+            color: #7ac9f0;
+            font-weight: bold;
+            font-size: 18px;
+            padding: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>个人简历</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>基本信息</legend>
+            <table>
+                <tr>
+                    <th>姓名</th>
+                    <td><input type="text" name="name" value="裴姝倩"></td>
+                    <th>性别</th>
+                    <td>
+                        <select name="gender" style="border: none; font-size: 16px; background: transparent;">
+                            <option value="女" selected>女</option>
+                            <option value="男">男</option>
+                        </select>
+                    </td>
+                    <th>年龄</th>
+                    <td><input type="text" name="age" value="20"></td>
+                    <td rowspan="4" class="photo">
+                        <img src="1.jpg" alt="个人照片">
+                    </td>
+                </tr>
+                <tr>
+                    <th>籍贯</th>
+                    <td><input type="text" name="native" value="山东省泰安市"></td>
+                    <th>电话</th>
+                    <td><input type="text" name="phone" value="19806289809"></td>
+                    <th>邮箱</th>
+                    <td><input type="email" name="email" value="2256899036@qq.com"></td>
+                </tr>
+                <tr>
+                    <th>学历</th>
+                    <td>
+                        <select name="education" style="border: none; font-size: 16px; background: transparent;">
+                            <option value="本科" selected>本科</option>
+                            <option value="专科">专科</option>
+                            <option value="硕士">硕士</option>
+                        </select>
+                    </td>
+                    <th>健康状况</th>
+                    <td><input type="text" name="health" value="良好"></td>
+                    <th>婚姻状况</th>
+                    <td>
+                        <select name="marital" style="border: none; font-size: 16px; background: transparent;">
+                            <option value="未婚" selected>未婚</option>
+                            <option value="已婚">已婚</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>专业能力</legend>
+            <table>
+                <tr>
+                    <th>求职意向</th>
+                    <td><input type="text" name="job" value="前端开发工程师"></td>
+                    <th>专业</th>
+                    <td><input type="text" name="major" value="计算机科学与技术"></td>
+                    <th>毕业院校</th>
+                    <td><input type="text" name="school" value="烟台理工学院"></td>
+                </tr>
+                <tr>
+                    <th>技能证书</th>
+                    <td colspan="5"><input type="text" name="certificate" value="驾驶证"></td>
+                </tr>
+                <tr>
+                    <th>项目经历</th>
+                    <td colspan="5">
+                        <textarea name="project">能够根据需求用 HTML 写页面结构，用 CSS 调整文字、图片。</textarea>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>综合说明</legend>
+            <table>
+                <tr>
+                    <th>个人特长与爱好</th>
+                    <td colspan="6">
+                        <textarea name="hobby">特长：基本掌握关于计算机方面的知识；爱好：运动、摄影，旅游。</textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <th>自我评价</th>
+                    <td colspan="6">
+                        <textarea name="evaluation">本人性格开朗乐观，具备较强的责任心与团队协作精神，学习在校期间，我系统掌握了数据结构、计算机组成原理、数据库等核心理论知识，并具备扎实的C/C++、Java、Python的知识。</textarea>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <div class="btn-group">
+            <button type="submit">提交信息</button>
+            <button type="reset">重置表单</button>
+        </div>
+    </form>
+</body>
+</html>
